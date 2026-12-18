@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: docker-advanced-app:compose
+    ports:
+      - "8082:80"
+    restart: unless-stopped
